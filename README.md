@@ -63,6 +63,8 @@ No checkboxes, status fields, or sub-sections. Rich context goes in `context.md`
 
 Keeping these three files current doesn't have to be a manual step at the end of a session. `claude-skills-for-pms` ships a `session-sync` skill built specifically for this convention: it scans the session, updates whichever of context.md, tasks.md, or log.md actually changed, and skips anything already captured. See [Extending the system](#extending-the-system) below for how to add it.
 
+**Optional: `docs/insights.md`, the moments that clicked.** Some of what a working session produces isn't a decision or a task: it's the moment you understood something differently. When you react to one ("that's interesting", "save this"), Claude proposes a three-line entry (the moment, the turn, why it matters outside the project) and writes it once you confirm. Over months it becomes study material, a source of things worth writing or talking about, and a record of when you learned what. The rule lives in `CLAUDE.md`, the template in `work/_templates/docs/`.
+
 ---
 
 ## The `docs/` folder

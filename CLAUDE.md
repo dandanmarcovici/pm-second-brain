@@ -156,6 +156,25 @@ Conventions for tasks.md, context.md, log.md, and folder structure are defined i
 
 ---
 
+## Insights
+
+<!--
+Keep as-is, or remove if you don't want it. Some of the most useful things
+a working session produces aren't decisions or tasks: they're the moments
+when something clicks. This rule makes sure those get kept, without you
+having to remember to write them down.
+-->
+
+When I react to something as a realization ("that's interesting", "that's an insight", "save this"), or when a discussion clearly overturns something I believed, propose an entry for the current container's `docs/insights.md`: the moment, the turn, and why it matters outside this project, in three short lines. Add it once I confirm, newest date first; create the file from `work/_templates/docs/insights.md` if it doesn't exist yet.
+
+- Propose, don't save silently. Not every "interesting" is an insight: keep what changed how I see something, not what was merely new.
+- Append, never rewrite earlier entries.
+- An insight is raw material, not a decision to publish anything.
+
+Conventions: `_system/workspace-structure.md`.
+
+---
+
 ## Language Rules
 
 <!--

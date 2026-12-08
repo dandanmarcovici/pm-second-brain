@@ -112,6 +112,22 @@ What was decided and the key rationale behind it.
 
 ---
 
+### docs/insights.md (optional)
+
+**Purpose:** The moments when something clicked: what you believed before, what the work showed instead. Raw material for study, writing and talks, and a record of when you learned what.
+
+**Not the log.** log.md records what was decided for this container. An insight is what changed in how you see something, written so it makes sense outside the container.
+
+**Format:** Newest date first. Each entry: the moment, the turn, why it matters outside the project, plus an optional angle tag. Template: `work/_templates/docs/insights.md`.
+
+**Rules:**
+- Created the first time a moment is worth keeping, not at setup
+- Claude proposes an entry when you react to a realization; you confirm before it is written
+- Append, never rewrite. If an insight turns out wrong, a new entry says so
+- Nothing in it is decided for publishing
+
+---
+
 ### docs/ folder
 
 **Purpose:** Supporting documents. Not tasks, not background.

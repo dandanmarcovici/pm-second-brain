@@ -145,7 +145,7 @@ The files in `_system/` and `work/knowledge/` are designed to hold priorities, s
 
 ## Background
 
-Built by [Daniel Marcovici](https://www.linkedin.com/in/daniel-marcovici). Fourteen years in industrial robotic software, now PM at Hypertherm. Building with AI tools on the side.
+Built by [Daniel Marcovici](https://www.linkedin.com/in/daniel-marcovici). Fourteen years in industrial robotic software, now a Product Manager. Building with AI tools on the side.
 
 This repo evolved from 10 months of actual use, not upfront design. The folder structure changed. The conventions got groomed over time. The templates here reflect what stayed.
 
